@@ -21,6 +21,14 @@
 
 ## 运行
 
+### 一键启动（Windows，推荐）
+
+**双击 `start.bat` 即可**。脚本会自动检查 Python 环境、按需安装依赖并启动程序，无需打开命令行。
+
+前提：已安装 Python 3.9+ 并在安装时勾选了 "Add Python to PATH"。若未安装，请到 https://www.python.org/downloads/ 下载。
+
+### 命令行启动
+
 需要 Python 3.9+ 与 Pillow：
 
 ```bash
@@ -34,6 +42,7 @@ python run.py
 
 ```
 PixelForge/
+├── start.bat              # Windows 一键启动脚本
 ├── run.py                 # 启动入口
 ├── app.py                 # Tkinter GUI
 ├── pixelforge/
