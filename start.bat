@@ -28,7 +28,7 @@ if errorlevel 1 (
 
 echo Starting PixelForge...
 echo.
-python run.py
+python -m pixelforge
 
 if errorlevel 1 (
     echo.
