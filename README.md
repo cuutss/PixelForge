@@ -33,25 +33,23 @@
 
 ```bash
 pip install -r requirements.txt
-python run.py
+python -m pixelforge
 ```
-
-也可以：`python -m pixelforge`
 
 ## 项目结构
 
 ```
 PixelForge/
-├── start.bat              # Windows 一键启动脚本
-├── run.py                 # 启动入口
-├── app.py                 # Tkinter GUI
-├── pixelforge/
-│   ├── __init__.py
-│   ├── __main__.py        # python -m pixelforge
+├── pixelforge/            # 应用包（所有代码统一在此）
+│   ├── __init__.py        # 包导出
+│   ├── __main__.py        # python -m pixelforge 入口
+│   ├── gui.py             # Tkinter GUI
 │   └── core.py            # 压缩核心 + 二分搜索
 ├── tests/
 │   └── test_core.py       # 单元测试
+├── start.bat              # Windows 一键启动脚本
 ├── requirements.txt
+├── LICENSE
 └── README.md
 ```
 
